@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Alber;
+}
+@font-face {
+    font-family: Alber;
+    src: url(Lemonada-VariableFont_wght.ttf);
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #000;
+    color: #fff;
+    padding: 25px;
+}
+header #header-title{
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: #fff;
+}
+header nav a{
+    color: #fff;
+    text-decoration: none;
+    padding: 10px;
+
+}
+header nav a:hover{
+    border: none;
+    border-radius: 8px;
+    background-color: #f1bd78;
+}
+
+header input{
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.container{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+    background-image: url(image/watches-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    color: #fff;
+
+}
+
+.watches-list{
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    background-color: #000;
+    gap: 150px;
+}
+.w-card{
+    width: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #f1bd78;
+    gap: 0 35px;
+    border-radius: 12px;
+    margin-top: 70px;
+    padding: 20px;
+}
+.watches-list .w-card img{
+    border-radius: 12px;
+    width: 100%;
+    margin: 25px 25px 0 25px;
+}
+.w-card h3{
+    color: #7a603d;
+    font-weight: 300;
+    margin: 12px 0;
+}
+.btn{
+    padding: 10px;
+    margin-bottom: 10px;
+    width: 260px;
+    border-radius: 12px;
+    color: #f1bd78;
+    font-size: large;
+}
